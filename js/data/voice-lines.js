@@ -1,0 +1,48 @@
+// המשפטים שנאמרים. הקובץ assets/voice/<id>.mp3 נוצר בקול של ג'מיני; אם הוא חסר, המשחק משתמש בקול של המכשיר.
+export const YES = { 'yes-galaxy': 'אלוף הגלקסיה!', 'yes-bravo': 'כל הכבוד!', 'yes-potato': 'בול פגיעה, יא תפוח אדמה!', 'yes-cannon': 'תותח על חלל!', 'yes-snail': 'גאון עם חילזון!', 'yes-one': 'מספר אחת!', 'yes-bomba': 'בומבה לבומבה!', 'yes-wow': 'וואי וואי!' };
+export const NO = { 'no-grape': 'שטויות במיץ ענבים!', 'no-popik': 'התבלבל לי הפופיק!', 'no-lolo': 'לא ולא!', 'no-banana': 'אופס בננה! נסה שוב!', 'no-socks': 'אבוי לי ולגרביים שלי!' };
+/** שם החיה (קובץ) */
+export const NAME = { zarkor: 'name-tanchik', tabby: 'name-shemesh', dixie: 'name-dixie', kirby: 'name-kirby', shihtzu: 'name-roko', gefen: 'name-gefen', cavalier: 'name-waffle', bunny: 'name-shchori' };
+/** מה אומרים כשהסצנה מופיעה (הקובץ בשם מזהה הסצנה) */
+export const SCENE = {
+  'zarkor-magician': "טנצ'יק הקוסם!",
+  'zarkor-space': "טנצ'יק בחלל!",
+  'zarkor-sofa': "טנצ'יק ישן על הספה!",
+  'zarkor-skate': "טנצ'יק על סקייטבורד!",
+  'zarkor-snow': "טנצ'יק בשלג עם הפינגווינים!",
+  'tabby-king': "שמש מלכת הטירה!",
+  'tabby-jungle': "שמש בג'ונגל!",
+  'tabby-pizza': "שמש מכינה פיצה!",
+  'tabby-fishing': "שמש דגה דגים!",
+  'tabby-library': "שמש קוראת ספר!",
+  'dixie-bath': "דיקסי באמבטיה!",
+  'dixie-dj': "דיקסי במסיבת ריקודים!",
+  'dixie-hero': "סופר דיקסי!",
+  'dixie-garden': "דיקסי בגינה!",
+  'dixie-moon': "דיקסי על הירח!",
+  'kirby-surf': "קירבי גולש על הגלים!",
+  'kirby-race': "קירבי במכונית מרוץ!",
+  'kirby-cowboy': "קירבי הקאובוי!",
+  'kirby-birthday': "יום הולדת לקירבי!",
+  'kirby-painter': "קירבי הצייר!",
+  'shihtzu-toys': "רוקו בחדר הצעצועים!",
+  'shihtzu-balloon': "רוקו בכדור פורח!",
+  'shihtzu-icecream': "רוקו מוכר גלידה!",
+  'shihtzu-bed': "לילה טוב, רוקו!",
+  'shihtzu-soccer': "רוקו משחק כדורגל!",
+  'gefen-pirate': "גפן על ספינת פיראטים!",
+  'gefen-pool': "גפן בבריכה!",
+  'gefen-fire': "גפן במכבי האש!",
+  'gefen-farm': "גפן בחווה!",
+  'gefen-camping': "גפן בקמפינג!",
+  'cavalier-bike': "וואפל על אופניים!",
+  'cavalier-picnic': "וואפל בפיקניק!",
+  'cavalier-pilot': "וואפל במטוס!",
+  'cavalier-ski': "וואפל עושה סקי!",
+  'cavalier-diver': "וואפל מתחת למים!",
+  'bunny-garden': "שחורי בגינת הגזרים!",
+  'bunny-rock': "שחורי כוכב הרוק!",
+  'bunny-lab': "שחורי המדען!",
+  'bunny-rain': "שחורי בגשם!",
+  'bunny-teaparty': "שחורי במסיבת תה!",
+};

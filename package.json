@@ -1,0 +1,1 @@
+{"name":"find-the-differences","private":true,"type":"module","scripts":{"test":"node tools/test.mjs && python3 tools/check.py","start":"python3 -m http.server 8000"}}

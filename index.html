@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>מצא את ההבדלים</title>
+<meta name="claude:search" content="A Hebrew spot-the-difference game for young children, played in portrait on a phone or tablet. Two cartoon pictures of pet cats, dogs and a rabbit sit one above the other; the child taps five differences, with three hearts, stars, confetti and a saved high score. Also known as find the differences.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#5ec8f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-screen="home">
+<main id="home" class="screen on">
+  <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+  <button class="round sound" aria-label="סאונד"></button>
+  <button class="round music" aria-label="מוזיקה"></button>
+  <div class="record"><span data-i="crown"></span><b class="best">0</b></div>
+  <div id="logo"></div>
+  <div id="cast"></div>
+  <div id="start"><button id="btncont" class="big" hidden><span>המשך</span></button><button id="btnplay" class="big"><span>התחל משחק</span></button></div>
+</main>
+<main id="game" class="screen">
+  <div id="hud">
+    <button id="ghome" class="round" aria-label="למסך הראשי" data-i="home"></button>
+    <div class="pill" aria-label="ניקוד"><span data-i="coin"></span><b id="score">0</b></div>
+    <div class="pill bestbox" aria-label="שיא"><span data-i="crown"></span><b class="best">0</b></div>
+    <div class="pill" aria-label="שלב"><span data-i="picture"></span><b id="level">1</b></div>
+    <button class="round sound" aria-label="סאונד"></button>
+    <div id="stars" role="img"></div>
+    <div id="hearts" role="img"></div>
+  </div>
+  <div id="pics"><div id="picA" class="pic"></div><div id="picB" class="pic"></div></div>
+  <div id="cheer"></div>
+  <div id="grand"><h2>ניצחתם הכל!</h2><div class="party"></div></div>
+  <div id="turn"><span data-i="phone"></span></div>
+</main>
+<main id="end" class="screen">
+  <h2 id="endtitle"></h2>
+  <div class="row"><div id="endpet"></div><div class="total"><span data-i="coin"></span><b id="endscore">0</b></div></div>
+  <div class="cards">
+    <div><span data-i="picture"></span><b id="endlevels">0</b><small>שלבים</small></div>
+    <div><span data-i="magnifier"></span><b id="endfound">0</b><small>הבדלים</small></div>
+    <div><span data-i="crown"></span><b class="best">0</b><small>שיא</small></div>
+  </div>
+  <button id="btnagain" class="big">שחק שוב</button>
+  <button id="btnhome" class="round" aria-label="למסך הראשי" data-i="home"></button>
+</main>
+<section id="debug" class="screen"></section>
+<div id="wipe"></div>
+<canvas id="fx"></canvas>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
